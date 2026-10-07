@@ -21,7 +21,7 @@ Esta é uma tradução portuguesa completa. Em caso de divergência, prevalece o
 
 </div>
 
-**Última atualização: 26 de agosto de 2026**
+**Última atualização: 7 de outubro de 2026**
 
 ## 1. Responsável pelo tratamento e contacto
 
@@ -52,6 +52,7 @@ Tratamos, em especial:
 - o nome de utilizador escolhido,
 - identificadores internos da conta, dispositivo e instalação,
 - idioma, sistema operativo, fabricante, modelo e tipo de dispositivo,
+- um código de país das definições regionais do dispositivo, quando disponível,
 - momentos de criação, início de sessão, última atividade e estado online, e
 - tokens técnicos de sessão e segurança. As credenciais de autenticação duradouras são armazenadas no servidor apenas sob forma de hash.
 
@@ -81,6 +82,12 @@ A Tixagy regista um conjunto limitado de eventos, como o primeiro arranque, iní
 
 A análise ocorre no serviço Tixagy. Não utilizamos plataformas publicitárias, rastreamento entre serviços ou perfis para publicidade personalizada.
 
+### Região do dispositivo para estatísticas agregadas
+
+Nos pedidos autenticados do perfil, a aplicação transmite um código de país de duas letras das definições regionais do dispositivo, por exemplo `DE`. Guardamo-lo no registo da instalação correspondente, associado à conta pseudónima Tixagy. Esta definição pode diferir do país de utilização real e não comprova residência nem nacionalidade.
+
+Utilizamos o código em estatísticas agregadas para dar prioridade a traduções e planear melhorias regionais do Tixagy. Não é apresentado a outros utilizadores. Para este dado não utilizamos coordenadas GPS nem geolocalização por IP, e a aplicação não solicita uma permissão de localização do sistema operativo. Guardamos apenas o último código comunicado; se o dispositivo não fornecer um código adequado, o valor fica vazio.
+
 ### Dados técnicos e armazenamento local
 
 As ligações ao serviço e as visitas ao site transmitem necessariamente dados técnicos, que podem incluir endereço IP, data e hora, endereço pedido, estado da resposta, versão do navegador ou aplicação e sistema operativo. Os fornecedores de alojamento podem tratá-los nos registos técnicos e de segurança.
@@ -93,6 +100,7 @@ A aplicação guarda localmente definições, idioma, perfil em cache, jogos ati
 - **Notificações push:** mensagens ativadas voluntariamente — consentimento, artigo 6.º, n.º 1, alínea a) do RGPD.
 - **Segurança e proteção da comunidade:** prevenção de manipulação, spam, abuso e acesso não autorizado, gestão de bloqueios e denúncias — artigo 6.º, n.º 1, alínea f) do RGPD. O interesse legítimo é um serviço seguro e justo.
 - **Melhoria e diagnóstico:** análise própria limitada, diagnóstico e estabilidade — artigo 6.º, n.º 1, alínea f) do RGPD. O interesse legítimo é um produto fiável e sustentável.
+- **Planeamento regional do produto:** estatísticas agregadas com base na região configurada do dispositivo para dar prioridade a traduções e melhorias regionais — artigo 6.º, n.º 1, alínea f) do RGPD. O nosso interesse legítimo é desenvolver o Tixagy de acordo com as necessidades dos utilizadores.
 - **Obrigações e pretensões legais:** cumprimento de obrigações e declaração, exercício ou defesa de direitos — artigo 6.º, n.º 1, alíneas c) e f) do RGPD.
 
 As classificações Elo, tabelas e sugestões são calculadas através de regras. A Tixagy não toma decisões exclusivamente automatizadas com efeitos jurídicos ou semelhantes nos termos do artigo 22.º do RGPD.
@@ -122,6 +130,7 @@ Na ausência de decisão de adequação, as transferências necessárias baseiam
 - **Mensagens de chat:** normalmente apagadas de forma automática 30 dias após a criação.
 - **Desafios e convites:** os desafios ativos expiram no máximo após 72 horas; registos expirados ou apagados são geralmente removidos após mais 30 dias.
 - **Sessões:** conservadas até terminar sessão, revogação ou expiração. Uma autorização renovável pode permanecer válida até 365 dias e o limite técnico absoluto é cinco anos. Registos expirados ou revogados são removidos após mais 30 dias.
+- **Região do dispositivo:** o último código de país transmitido é guardado no registo da instalação correspondente, atualizado nos pedidos posteriores do perfil e eliminado com a instalação pelo processo de limpeza existente ou na eliminação definitiva da conta.
 - **Dados de jogo, progresso, amizades e análise:** em regra durante a existência da conta ativa.
 - **Bloqueios e denúncias:** enquanto necessários para segurança, análise de incidentes ou pretensões legais.
 - **Registos técnicos:** durante o período necessário para diagnóstico, segurança e prevenção de abuso; os fornecedores podem definir prazos adicionais.

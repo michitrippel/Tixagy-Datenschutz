@@ -21,7 +21,7 @@ La présente page est une traduction française complète. En cas de divergence,
 
 </div>
 
-**Dernière mise à jour : 26 août 2026**
+**Dernière mise à jour : 7 octobre 2026**
 
 ## 1. Responsable du traitement et contact
 
@@ -52,6 +52,7 @@ Nous traitons notamment :
 - le nom d’utilisateur choisi,
 - des identifiants internes de compte, d’appareil et d’installation,
 - la langue, le système d’exploitation, le fabricant, le modèle et le type d’appareil,
+- un code pays issu des réglages régionaux de l’appareil, lorsqu’il est disponible,
 - les dates de création, de connexion, de dernière activité et le statut en ligne, ainsi que
 - les jetons techniques de session et de sécurité. Les justificatifs d’authentification durables ne sont conservés sur le serveur que sous forme hachée.
 
@@ -81,6 +82,12 @@ Tixagy enregistre un ensemble limité d’événements, par exemple le premier d
 
 L’analyse a lieu au sein du service Tixagy. Nous n’utilisons ni plateforme publicitaire, ni suivi entre services, ni profil destiné à la publicité personnalisée.
 
+### Région de l’appareil pour des statistiques agrégées
+
+Lors des demandes authentifiées du profil, l’application transmet un code pays à deux lettres issu des réglages régionaux de l’appareil, par exemple `DE`. Nous le conservons dans l’enregistrement de l’installation concernée, associé au compte pseudonyme Tixagy. Ce réglage peut différer du pays d’utilisation réel et ne prouve ni la résidence ni la nationalité.
+
+Nous utilisons ce code dans des statistiques agrégées afin de prioriser les traductions et de planifier les améliorations régionales de Tixagy. Il n’est pas affiché aux autres utilisateurs. Nous n’utilisons ni coordonnées GPS ni géolocalisation par IP pour cette valeur, et l’application ne demande pas d’autorisation de localisation du système d’exploitation. Seul le dernier code communiqué est conservé ; si l’appareil ne fournit aucun code approprié, la valeur reste vide.
+
 ### Données techniques et stockage local
 
 Les connexions au service et les visites de ce site transmettent nécessairement des données techniques pouvant comprendre l’adresse IP, la date et l’heure, l’adresse demandée, l’état de la réponse, la version du navigateur ou de l’application et le système d’exploitation. Les hébergeurs peuvent les traiter dans leurs journaux techniques et de sécurité.
@@ -93,6 +100,7 @@ L’application conserve localement les réglages, la langue, un profil en cache
 - **Notifications push :** messages activés volontairement — consentement, article 6, paragraphe 1, point a du RGPD.
 - **Sécurité et protection de la communauté :** prévention de la manipulation, du spam, des abus et des accès non autorisés, gestion des blocages et signalements — article 6, paragraphe 1, point f du RGPD. Notre intérêt légitime est d’exploiter un service sûr et équitable.
 - **Amélioration et diagnostic :** analyse interne limitée, diagnostic et stabilité — article 6, paragraphe 1, point f du RGPD. Notre intérêt légitime est un produit fiable et économiquement viable.
+- **Planification régionale du produit :** statistiques agrégées selon la région configurée de l’appareil pour prioriser les traductions et les améliorations régionales — article 6, paragraphe 1, point f du RGPD. Notre intérêt légitime est de développer Tixagy selon les besoins des utilisateurs.
 - **Obligations et droits en justice :** respect d’obligations et constatation, exercice ou défense de droits — article 6, paragraphe 1, points c et f du RGPD.
 
 Les classements Elo, tableaux de classement et suggestions sont calculés selon des règles. Tixagy ne prend aucune décision exclusivement automatisée produisant des effets juridiques ou similaires au sens de l’article 22 du RGPD.
@@ -122,6 +130,7 @@ En l’absence de décision d’adéquation, les transferts nécessaires reposen
 - **Messages de discussion :** supprimés automatiquement en principe 30 jours après leur création.
 - **Défis et invitations :** les défis actifs expirent après 72 heures au maximum ; les enregistrements expirés ou supprimés sont généralement purgés après 30 jours supplémentaires.
 - **Sessions :** conservées jusqu’à déconnexion, révocation ou expiration. Une autorisation renouvelable peut rester valable jusqu’à 365 jours et la limite technique absolue est de cinq ans. Les sessions expirées ou révoquées sont purgées après 30 jours supplémentaires.
+- **Région de l’appareil :** le dernier code pays transmis est conservé dans l’enregistrement de l’installation concernée, actualisé lors des demandes ultérieures du profil et supprimé avec l’installation par le processus de nettoyage existant ou lors de la suppression définitive du compte.
 - **Données de jeu, progression, amitiés et analyse :** en principe pendant la durée de vie du compte actif.
 - **Blocages et signalements :** aussi longtemps que nécessaire à la sécurité, à l’examen d’un incident ou à des droits en justice.
 - **Journaux techniques :** pendant la durée nécessaire au diagnostic, à la sécurité et à la prévention des abus ; les prestataires peuvent prévoir des délais supplémentaires.

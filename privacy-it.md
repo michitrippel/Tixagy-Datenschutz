@@ -21,7 +21,7 @@ Questa è una traduzione italiana completa. In caso di differenze prevale l’[o
 
 </div>
 
-**Ultimo aggiornamento: 26 agosto 2026**
+**Ultimo aggiornamento: 7 ottobre 2026**
 
 ## 1. Titolare del trattamento e contatti
 
@@ -52,6 +52,7 @@ Trattiamo in particolare:
 - il nome utente scelto,
 - identificatori interni di account, dispositivo e installazione,
 - lingua, sistema operativo, produttore, modello e tipo di dispositivo,
+- un codice paese dalle impostazioni regionali del dispositivo, se disponibile,
 - date e ore di creazione, accesso, ultima attività e stato online, e
 - token tecnici di sessione e sicurezza. Le credenziali di autenticazione persistenti sono conservate sul server soltanto in forma hash.
 
@@ -81,6 +82,12 @@ Tixagy registra un insieme limitato di eventi, ad esempio primo avvio, inizio o 
 
 L’analisi avviene all’interno del servizio Tixagy. Non usiamo piattaforme pubblicitarie, tracciamento tra servizi o profili per pubblicità personalizzata.
 
+### Regione del dispositivo per statistiche aggregate
+
+Durante le richieste autenticate del profilo, l’app trasmette un codice paese di due lettere dalle impostazioni regionali del dispositivo, ad esempio `DE`. Lo conserviamo nel record dell’installazione corrispondente, associato all’account pseudonimo Tixagy. Questa impostazione può differire dal paese di utilizzo effettivo e non dimostra residenza o nazionalità.
+
+Utilizziamo il codice per statistiche aggregate per dare priorità alle traduzioni e pianificare miglioramenti regionali di Tixagy. Non viene mostrato agli altri utenti. Per questo dato non utilizziamo coordinate GPS né geolocalizzazione IP e l’app non richiede un’autorizzazione alla posizione del sistema operativo. Conserviamo solo l’ultimo codice comunicato; se il dispositivo non fornisce un codice adeguato, il valore resta vuoto.
+
 ### Dati tecnici e memorizzazione locale
 
 Le connessioni al servizio e le visite al sito trasmettono necessariamente dati tecnici, che possono includere indirizzo IP, data e ora, indirizzo richiesto, stato della risposta, versione del browser o dell’app e sistema operativo. I fornitori di hosting possono trattarli nei log tecnici e di sicurezza.
@@ -93,6 +100,7 @@ L’app conserva localmente impostazioni, lingua, profilo in cache, partite atti
 - **Notifiche push:** messaggi attivati volontariamente — consenso, articolo 6, paragrafo 1, lettera a RGPD.
 - **Sicurezza e protezione della comunità:** prevenzione di manipolazione, spam, abusi e accessi non autorizzati, gestione di blocchi e segnalazioni — articolo 6, paragrafo 1, lettera f RGPD. Il nostro legittimo interesse è un servizio sicuro e corretto.
 - **Miglioramento e diagnostica:** analisi interna limitata, diagnosi e stabilità — articolo 6, paragrafo 1, lettera f RGPD. Il nostro legittimo interesse è un prodotto affidabile e sostenibile.
+- **Pianificazione regionale del prodotto:** statistiche aggregate basate sulla regione impostata nel dispositivo per dare priorità alle traduzioni e ai miglioramenti regionali — articolo 6, paragrafo 1, lettera f RGPD. Il nostro legittimo interesse è sviluppare Tixagy in base alle esigenze degli utenti.
 - **Obblighi e rivendicazioni legali:** adempimento di obblighi e accertamento, esercizio o difesa di un diritto — articolo 6, paragrafo 1, lettere c e f RGPD.
 
 Elo, classifiche e suggerimenti vengono calcolati secondo regole. Tixagy non prende decisioni unicamente automatizzate con effetti giuridici o analogamente significativi ai sensi dell’articolo 22 RGPD.
@@ -122,6 +130,7 @@ In assenza di una decisione di adeguatezza, i trasferimenti necessari si basano 
 - **Messaggi chat:** normalmente eliminati automaticamente 30 giorni dopo la creazione.
 - **Sfide e inviti:** le sfide attive scadono al massimo dopo 72 ore; i record scaduti o cancellati sono generalmente rimossi dopo ulteriori 30 giorni.
 - **Sessioni:** conservate fino a disconnessione, revoca o scadenza. Un’autorizzazione rinnovabile può restare valida fino a 365 giorni e il limite tecnico assoluto è cinque anni. Le sessioni scadute o revocate vengono rimosse dopo ulteriori 30 giorni.
+- **Regione del dispositivo:** l’ultimo codice paese trasmesso è conservato nel record dell’installazione corrispondente, aggiornato nelle successive richieste del profilo ed eliminato con l’installazione dal processo di pulizia esistente o alla cancellazione definitiva dell’account.
 - **Dati di gioco, progresso, amicizie e analisi:** in genere per la durata dell’account attivo.
 - **Blocchi e segnalazioni:** finché necessari per sicurezza, verifica di incidenti o rivendicazioni legali.
 - **Log tecnici:** per il periodo necessario a diagnosi, sicurezza e prevenzione degli abusi; i fornitori possono applicare ulteriori termini.

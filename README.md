@@ -6,7 +6,7 @@
 
 </div>
 
-**Stand: 26. August 2026**
+**Stand: 7. Oktober 2026**
 
 ## 1. Verantwortlicher und Kontakt
 
@@ -40,6 +40,7 @@ Wir verarbeiten dabei insbesondere:
 - einen frei gewählten Benutzernamen,
 - interne Konto-, Geräte- und Installationskennungen,
 - Sprache, Betriebssystem, Gerätehersteller, Modell und Gerätetyp,
+- Ländercode aus den Regionseinstellungen des Geräts, soweit verfügbar,
 - Zeitpunkte der Erstellung, Anmeldung, letzten Aktivität und Online-Status sowie
 - technisch notwendige Sitzungs- und Sicherheitstoken. Auf dem Server werden dauerhaft benötigte Token nur in gehashter Form gespeichert.
 
@@ -75,6 +76,12 @@ Tixagy erfasst in begrenztem Umfang Ereignisse innerhalb der App, zum Beispiel e
 
 Diese Auswertung findet im Tixagy-Service statt. Wir verwenden dafür keine Werbeplattform, kein dienstübergreifendes Tracking und kein Analyseprofil für personalisierte Werbung.
 
+### Geräteregion für zusammengefasste Statistiken
+
+Bei authentifizierten Profilabrufen übermittelt die App einen zweistelligen Ländercode aus den Regionseinstellungen des Geräts, zum Beispiel `DE`. Wir speichern diesen Wert im Datensatz der jeweiligen Installation, der dem pseudonymen Tixagy-Konto zugeordnet ist. Die Geräteeinstellung kann vom tatsächlichen Aufenthaltsland abweichen und ist kein Nachweis für Wohnort oder Staatsangehörigkeit.
+
+Wir verwenden den Code für zusammengefasste Statistiken, um Übersetzungen zu priorisieren und die regionale Weiterentwicklung von Tixagy zu planen. Der Wert wird anderen Nutzern nicht angezeigt. Dafür verwenden wir weder GPS-Koordinaten noch eine IP-Geolokalisierung; eine Standortberechtigung des Betriebssystems wird nicht angefragt. Es wird nur der zuletzt gemeldete Code gespeichert; wenn das Gerät keinen geeigneten Code bereitstellt, bleibt der Wert leer.
+
 ### Technische Verbindungsdaten
 
 Bei Verbindungen zum Tixagy-Service und beim Aufruf dieser Website werden technisch notwendige Angaben übertragen. Dazu können IP-Adresse, Zeitpunkt, aufgerufene Adresse, Antwortstatus, Browser- beziehungsweise App-Version und Betriebssystem gehören. Solche Angaben können in Sicherheits- und Serverprotokollen der beteiligten Hosting-Dienste verarbeitet werden.
@@ -91,6 +98,7 @@ Wir verarbeiten Daten nur, soweit dies für folgende Zwecke erforderlich ist:
 - **Push-Nachrichten:** Versand freiwillig aktivierter Mitteilungen. Rechtsgrundlage ist deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO.
 - **Sicherheit und Community-Schutz:** Schutz vor Manipulation, Spam, Missbrauch und unberechtigtem Zugriff sowie Bearbeitung von Blockierungen und Meldungen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt im sicheren und fairen Betrieb des Dienstes.
 - **Verbesserung und Fehleranalyse:** begrenzte eigene Nutzungsanalyse, technische Diagnose und Stabilisierung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in einem verständlichen, zuverlässigen und wirtschaftlich betreibbaren Produkt.
+- **Regionale Produktplanung:** zusammengefasste Statistiken anhand der eingestellten Geräteregion zur Priorisierung von Übersetzungen und regionalen Verbesserungen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in der bedarfsgerechten Weiterentwicklung von Tixagy.
 - **Rechtliche Pflichten und Ansprüche:** soweit eine Verarbeitung zur Erfüllung gesetzlicher Pflichten oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist. Rechtsgrundlagen sind Art. 6 Abs. 1 lit. c und lit. f DSGVO.
 
 Elo-Werte, Ranglisten und Spielvorschläge werden regelbasiert berechnet. Tixagy trifft keine ausschließlich automatisierte Entscheidung mit rechtlicher oder ähnlich erheblicher Wirkung im Sinne von Art. 22 DSGVO.
@@ -124,6 +132,7 @@ Wir speichern Daten nur so lange, wie sie für den jeweiligen Zweck benötigt we
 - **Chat-Nachrichten:** werden grundsätzlich 30 Tage nach Erstellung automatisch gelöscht.
 - **Herausforderungen und Einladungen:** aktive Herausforderungen laufen nach spätestens 72 Stunden ab. Abgelaufene oder gelöschte Datensätze werden in der Regel nach weiteren 30 Tagen bereinigt.
 - **Anmeldesitzungen:** bleiben bis zur Abmeldung, zum Widerruf oder zum Ablauf gültig. Eine erneuerbare Anmeldung kann bis zu 365 Tage gültig sein; die absolute technische Sitzungsgrenze beträgt fünf Jahre. Abgelaufene oder widerrufene Sitzungsdatensätze werden nach weiteren 30 Tagen bereinigt.
+- **Geräteregion:** gespeichert wird der zuletzt übermittelte Ländercode im jeweiligen Installationsdatensatz. Er wird bei späteren Profilabrufen aktualisiert und mit der Installation im bestehenden Bereinigungsprozess oder bei endgültiger Kontolöschung entfernt.
 - **Spiel-, Fortschritts-, Freundschafts- und Analysedaten:** grundsätzlich für die Dauer des aktiven Kontos, damit Verlauf, Rang und Funktionen verfügbar bleiben.
 - **Blockierungen und Meldungen:** solange sie für Community-Schutz, Prüfung eines Vorfalls oder mögliche Rechtsansprüche erforderlich sind.
 - **Technische Protokolle:** für den zur Fehleranalyse, Sicherheit und Missbrauchsabwehr erforderlichen Zeitraum; konkrete Fristen können sich zusätzlich aus den Regeln der Hosting-Dienstleister ergeben.

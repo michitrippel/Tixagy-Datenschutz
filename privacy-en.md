@@ -21,7 +21,7 @@ This is a complete English translation. If wording differs, the [German original
 
 </div>
 
-**Last updated: 26 August 2026**
+**Last updated: 7 October 2026**
 
 ## 1. Controller and contact
 
@@ -52,6 +52,7 @@ We process, in particular:
 - your chosen username,
 - internal account, device and installation identifiers,
 - language, operating system, device manufacturer, model and device type,
+- a country code from the device’s region settings, where available,
 - account creation, login, last activity and online-status timestamps, and
 - technically necessary session and security tokens. Long-lived authentication credentials are stored on the server only in hashed form.
 
@@ -81,6 +82,12 @@ Tixagy records a limited set of in-app events such as first launch, starting or 
 
 This analysis takes place within the Tixagy service. We do not use an advertising platform, cross-service tracking or profiles for personalised advertising.
 
+### Device region for aggregate statistics
+
+During authenticated profile requests, the app sends a two-letter country code from the device’s region settings, such as `DE`. We store it in the relevant installation record associated with the pseudonymous Tixagy account. This setting may differ from the actual country of use and does not establish residence or nationality.
+
+We use the code for aggregate statistics to prioritise translations and plan regional improvements to Tixagy. It is not displayed to other users. We use neither GPS coordinates nor IP geolocation for this value, and the app does not request an operating-system location permission. Only the most recently reported code is stored; if the device provides no suitable code, the value remains empty.
+
 ### Technical connection data and local storage
 
 Connections to the Tixagy service and visits to this website necessarily transmit technical data. This may include IP address, time, requested address, response status, browser or app version and operating system. Hosting providers may process this information in security and server logs.
@@ -95,6 +102,7 @@ We process data for the following purposes:
 - **Push notifications:** voluntarily enabled messages — consent under Article 6(1)(a) GDPR.
 - **Security and community protection:** preventing manipulation, spam, abuse and unauthorised access, and handling blocks and reports — Article 6(1)(f) GDPR. Our legitimate interest is a safe and fair service.
 - **Improvement and troubleshooting:** limited first-party analytics, diagnostics and stability — Article 6(1)(f) GDPR. Our legitimate interest is a reliable and economically sustainable product.
+- **Regional product planning:** aggregate statistics based on the configured device region to prioritise translations and regional improvements — Article 6(1)(f) GDPR. Our legitimate interest is developing Tixagy in line with users’ needs.
 - **Legal obligations and claims:** compliance with applicable law and establishing, exercising or defending legal claims — Article 6(1)(c) and (f) GDPR.
 
 Elo ratings, rankings and game suggestions are calculated using rules. Tixagy does not make solely automated decisions producing legal or similarly significant effects within Article 22 GDPR.
@@ -126,6 +134,7 @@ Where no adequacy decision applies, necessary transfers rely in particular on Eu
 - **Chat messages:** normally deleted automatically 30 days after creation.
 - **Challenges and invitations:** active challenges expire after no more than 72 hours; expired or deleted records are generally removed after a further 30 days.
 - **Login sessions:** retained until logout, revocation or expiry. Renewable login authorisation may remain valid for up to 365 days and the absolute technical session limit is five years. Expired or revoked session records are removed after a further 30 days.
+- **Device region:** the most recently submitted country code is kept in the relevant installation record, updated on later profile requests and removed with the installation by the existing cleanup process or on permanent account deletion.
 - **Game, progress, friendship and analytics data:** generally retained while the account is active so history, rankings and features remain available.
 - **Blocks and reports:** retained for as long as needed for community safety, incident review or legal claims.
 - **Technical logs:** retained for the period necessary for troubleshooting, security and abuse prevention; provider rules may set additional periods.

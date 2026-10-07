@@ -21,7 +21,7 @@ Esta es una traducción completa al español. En caso de discrepancia, prevalece
 
 </div>
 
-**Última actualización: 26 de agosto de 2026**
+**Última actualización: 7 de octubre de 2026**
 
 ## 1. Responsable y contacto
 
@@ -52,6 +52,7 @@ Tratamos, en particular:
 - el nombre de usuario elegido,
 - identificadores internos de cuenta, dispositivo e instalación,
 - idioma, sistema operativo, fabricante, modelo y tipo de dispositivo,
+- un código de país de la configuración regional del dispositivo, cuando esté disponible,
 - fechas y horas de creación, inicio de sesión, última actividad y estado en línea, y
 - tokens técnicos de sesión y seguridad. Las credenciales de autenticación persistentes se guardan en el servidor únicamente en forma de hash.
 
@@ -81,6 +82,12 @@ Tixagy registra un conjunto limitado de eventos, como el primer inicio, el comie
 
 El análisis se realiza dentro del servicio Tixagy. No utilizamos plataformas publicitarias, seguimiento entre servicios ni perfiles para publicidad personalizada.
 
+### Región del dispositivo para estadísticas agregadas
+
+En las solicitudes autenticadas del perfil, la aplicación transmite un código de país de dos letras de la configuración regional del dispositivo, por ejemplo `DE`. Lo guardamos en el registro de la instalación correspondiente, vinculado a la cuenta seudónima de Tixagy. Esta configuración puede diferir del país de uso real y no acredita residencia ni nacionalidad.
+
+Utilizamos el código para estadísticas agregadas con el fin de priorizar traducciones y planificar mejoras regionales de Tixagy. No se muestra a otros usuarios. Para este dato no utilizamos coordenadas GPS ni geolocalización por IP, y la aplicación no solicita un permiso de ubicación del sistema operativo. Solo guardamos el último código comunicado; si el dispositivo no proporciona un código adecuado, el valor queda vacío.
+
 ### Datos técnicos y almacenamiento local
 
 Las conexiones al servicio Tixagy y las visitas a esta web transmiten necesariamente datos técnicos, que pueden incluir dirección IP, fecha y hora, dirección solicitada, estado de respuesta, versión del navegador o aplicación y sistema operativo. Los proveedores de alojamiento pueden tratarlos en registros técnicos y de seguridad.
@@ -93,6 +100,7 @@ La aplicación almacena localmente ajustes, idioma, un perfil en caché, partida
 - **Notificaciones push:** mensajes activados voluntariamente — consentimiento, artículo 6.1.a RGPD.
 - **Seguridad y protección de la comunidad:** prevención de manipulación, spam, abuso y accesos no autorizados, así como gestión de bloqueos y denuncias — artículo 6.1.f RGPD. Nuestro interés legítimo es mantener un servicio seguro y justo.
 - **Mejora y diagnóstico:** analítica propia limitada, diagnóstico técnico y estabilidad — artículo 6.1.f RGPD. Nuestro interés legítimo es ofrecer un producto fiable y económicamente sostenible.
+- **Planificación regional del producto:** estadísticas agregadas según la región configurada del dispositivo para priorizar traducciones y mejoras regionales — artículo 6.1.f RGPD. Nuestro interés legítimo es desarrollar Tixagy según las necesidades de sus usuarios.
 - **Obligaciones y reclamaciones legales:** cumplimiento de obligaciones y formulación, ejercicio o defensa de reclamaciones — artículo 6.1.c y f RGPD.
 
 Las puntuaciones Elo, clasificaciones y sugerencias se calculan mediante reglas. Tixagy no adopta decisiones exclusivamente automatizadas con efectos jurídicos o similares en el sentido del artículo 22 RGPD.
@@ -122,6 +130,7 @@ Cuando no existe una decisión de adecuación, las transferencias necesarias se 
 - **Mensajes de chat:** se eliminan normalmente de forma automática 30 días después de su creación.
 - **Desafíos e invitaciones:** los desafíos activos caducan como máximo a las 72 horas; los registros caducados o eliminados se depuran generalmente tras otros 30 días.
 - **Sesiones:** se conservan hasta cierre, revocación o caducidad. Una autorización renovable puede ser válida hasta 365 días y el límite técnico absoluto de sesión es de cinco años. Los registros caducados o revocados se depuran tras otros 30 días.
+- **Región del dispositivo:** el último código de país transmitido se guarda en el registro de la instalación correspondiente, se actualiza en posteriores solicitudes del perfil y se elimina con la instalación mediante el proceso de limpieza existente o al eliminar definitivamente la cuenta.
 - **Datos de juego, progreso, amistades y analítica:** en general, mientras la cuenta permanezca activa.
 - **Bloqueos y denuncias:** mientras sean necesarios para seguridad, revisión de incidentes o reclamaciones legales.
 - **Registros técnicos:** durante el tiempo necesario para diagnóstico, seguridad y prevención de abuso; los proveedores pueden establecer plazos adicionales.
