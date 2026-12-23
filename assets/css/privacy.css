@@ -153,9 +153,9 @@ button:focus-visible {
 
 .language-links {
   display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
   gap: 0.2rem;
-  overflow-x: auto;
-  scrollbar-width: thin;
 }
 
 .language-links a {
@@ -262,11 +262,11 @@ button:focus-visible {
 
 .policy-card ul,
 .policy-card ol {
-  padding-left: 1.45rem;
+  padding-inline-start: 1.45rem;
 }
 
 .policy-card li {
-  padding-left: 0.18rem;
+  padding-inline-start: 0.18rem;
 }
 
 .policy-card li + li {
@@ -284,7 +284,7 @@ button:focus-visible {
     linear-gradient(135deg, rgb(242 109 18 / 15%), rgb(160 176 142 / 8%)),
     var(--surface);
   border: 1px solid rgb(242 109 18 / 36%);
-  border-left: 4px solid var(--orange);
+  border-inline-start: 4px solid var(--orange);
   border-radius: 0.95rem;
 }
 
@@ -461,7 +461,7 @@ button:focus-visible {
 }
 
 .hub-account-action strong::after {
-  margin-left: 0.45rem;
+  margin-inline-start: 0.45rem;
   color: var(--orange-light);
   content: "→";
 }
@@ -819,3 +819,8 @@ button:focus-visible {
     transition: none;
   }
 }
+
+/* Arabic policy copy uses system shaping and logical layout without mirroring Latin identifiers. */
+html[dir="rtl"] .policy-card { font-family: system-ui, sans-serif; }
+.policy-card a, .policy-card code { unicode-bidi: isolate; }
+.policy-card a[href^="mailto:"], .policy-card code { direction: ltr; }

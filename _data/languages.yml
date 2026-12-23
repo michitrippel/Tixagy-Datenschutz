@@ -1,4 +1,6 @@
 - code: de
+  overview_label: Alle Sprachen
+  privacy_label: Datenschutz
   label: Deutsch
   path: /privacy/de/
   availability: Vollständige Originalfassung
@@ -6,8 +8,9 @@
   language_selection_label: Tixagy Datenschutz – Sprachauswahl
   footer_label: Rechtliches und Kontakt
   delete_label: Konto löschen
-
 - code: en
+  overview_label: All languages
+  privacy_label: Privacy
   label: English
   path: /privacy/en/
   availability: Complete localized version
@@ -15,8 +18,9 @@
   language_selection_label: Tixagy privacy language selection
   footer_label: Legal and contact
   delete_label: Delete account
-
 - code: es
+  overview_label: Todos los idiomas
+  privacy_label: Privacidad
   label: Español
   path: /privacy/es/
   availability: Versión localizada completa
@@ -24,8 +28,9 @@
   language_selection_label: Selección de idioma de privacidad de Tixagy
   footer_label: Información legal y contacto
   delete_label: Eliminar cuenta
-
 - code: fr
+  overview_label: Toutes les langues
+  privacy_label: Confidentialité
   label: Français
   path: /privacy/fr/
   availability: Version localisée complète
@@ -33,8 +38,9 @@
   language_selection_label: Sélection de la langue de confidentialité Tixagy
   footer_label: Mentions légales et contact
   delete_label: Supprimer le compte
-
 - code: it
+  overview_label: Tutte le lingue
+  privacy_label: Privacy
   label: Italiano
   path: /privacy/it/
   availability: Versione localizzata completa
@@ -42,8 +48,9 @@
   language_selection_label: Selezione della lingua per la privacy di Tixagy
   footer_label: Informazioni legali e contatti
   delete_label: Elimina account
-
 - code: pt
+  overview_label: Todos os idiomas
+  privacy_label: Privacidade
   label: Português
   path: /privacy/pt/
   availability: Versão localizada completa
@@ -51,8 +58,9 @@
   language_selection_label: Seleção do idioma da privacidade Tixagy
   footer_label: Informação jurídica e contacto
   delete_label: Eliminar conta
-
 - code: ru
+  overview_label: Все языки
+  privacy_label: Конфиденциальность
   label: Русский
   path: /privacy/ru/
   availability: Полная локализованная версия
@@ -60,3 +68,84 @@
   language_selection_label: Выбор языка политики конфиденциальности Tixagy
   footer_label: Правовая информация и контакты
   delete_label: Удалить учётную запись
+- code: hi
+  label: हिन्दी
+  path: /privacy/hi/
+  availability: पूर्ण स्थानीयकृत संस्करण
+  skip_label: सामग्री पर जाएँ
+  language_selection_label: Tixagy गोपनीयता की भाषा चुनें
+  footer_label: कानूनी जानकारी और संपर्क
+  delete_label: खाता हटाएँ
+  overview_label: सभी भाषाएँ
+  privacy_label: गोपनीयता
+- code: zh
+  label: 中文（普通话）
+  path: /privacy/zh/
+  availability: 完整本地化版本
+  skip_label: 跳至内容
+  language_selection_label: Tixagy隐私政策语言选择
+  footer_label: 法律信息与联系
+  delete_label: 删除账号
+  overview_label: 所有语言
+  privacy_label: 隐私
+- code: id
+  label: Bahasa Indonesia
+  path: /privacy/id/
+  availability: Lengkapi versi lokal
+  skip_label: Lewati ke konten
+  language_selection_label: Pilihan bahasa privasi Tixagy
+  footer_label: Hukum dan kontak
+  delete_label: Hapus akun
+  overview_label: Semua bahasa
+  privacy_label: Pribadi
+- code: tr
+  label: Türkçe
+  path: /privacy/tr/
+  availability: Tam yerelleştirilmiş sürüm
+  skip_label: İçeriğe atla
+  language_selection_label: Tixagy gizlilik dili seçimi
+  footer_label: Yasal ve iletişim
+  delete_label: Hesabı sil
+  overview_label: Tüm diller
+  privacy_label: Mahremiyet
+- code: ja
+  label: 日本語
+  path: /privacy/ja/
+  availability: 完全なローカライズ版
+  skip_label: コンテンツにスキップ
+  language_selection_label: Tixagy プライバシー言語の選択
+  footer_label: 法的および連絡先
+  delete_label: アカウントを削除する
+  overview_label: すべての言語
+  privacy_label: プライバシー
+- code: ko
+  label: 한국어
+  path: /privacy/ko/
+  availability: 완전한 현지화 버전
+  skip_label: 콘텐츠로 건너뛰기
+  language_selection_label: Tixagy 개인 정보 보호 언어 선택
+  footer_label: 법률 및 연락처
+  delete_label: 계정 삭제
+  overview_label: 모든 언어
+  privacy_label: 은둔
+- code: pl
+  label: Polski
+  path: /privacy/pl/
+  availability: Kompletna zlokalizowana wersja
+  skip_label: Przejdź do treści
+  language_selection_label: Wybór języka prywatności Tixagy
+  footer_label: Legalność i kontakt
+  delete_label: Usuń konto
+  overview_label: Wszystkie języki
+  privacy_label: Prywatność
+- code: ar
+  label: العربية
+  path: /privacy/ar/
+  dir: rtl
+  availability: نسخة مترجمة كاملة
+  skip_label: انتقل إلى المحتوى
+  language_selection_label: اختيار لغة الخصوصية Tixagy
+  footer_label: القانونية والاتصال
+  delete_label: حذف الحساب
+  overview_label: جميع اللغات
+  privacy_label: خصوصية
